@@ -9,3 +9,6 @@
 # Co-reference resolution
    ### Disambiguate mentions and group mentions together
    `**Anita**` met `**Joseph**` at the market. **`He`** surprised `**her **`with a rose.
+
+# Question Answering
+   ### Given a question, find the most appropriate answer form the text.
